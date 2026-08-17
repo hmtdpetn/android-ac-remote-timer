@@ -1,0 +1,17 @@
+# Generated Android build products
+/build/
+*.apk
+
+# Local signing material
+/tools/*.jks
+/tools/*.keystore
+
+# IDE and operating-system files
+/.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# The upstream project is kept as a separate checkout and is recorded by commit
+# in THIRD_PARTY_LOCK.md instead of being copied into this repository history.
+/third_party/IRremoteESP8266/
